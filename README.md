@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abhishek 👋
 
-<!--
-**Abhi65joshi/Abhi65joshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of IT Security student at **Ontario Tech University**, aspiring **SOC Analyst**.
+Background: B.Sc. & M.Sc. in Computer Applications & IT, plus a year as a Junior Software Developer, now focused on blue-team security.
 
-Here are some ideas to get you started:
+### 🔐 What I work on
+- Detection engineering & log analysis (Linux, Windows Event Logs, web servers)
+- Network threat hunting & packet analysis
+- Phishing triage and IOC extraction
+- Home SOC lab: Kali + Windows VMs on VirtualBox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Projects
+| Project | What it does |
+|---|---|
+| [LogSentinel](https://github.com/Abhi65joshi/logsentinel) | Rule-based log detection engine, 20 detections mapped to MITRE ATT&CK |
+
+### 🧰 Tools & skills
+Python · Linux · Windows Event Logs · Wireshark · Nmap · Kali Linux · MITRE ATT&CK · Git
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/abhishek-joshi-2a459721a) · abhishekjoshimit@gmail.com
+
+📍 Toronto, Ontario · Open to SOC / cybersecurity internships
