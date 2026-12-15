@@ -1,23 +1,29 @@
 # Hi, I'm Abhishek 👋
 
-Master of IT Security student at **Ontario Tech University**, aspiring **SOC Analyst**.
-Background: B.Sc. & M.Sc. in Computer Applications & IT, plus a year as a Junior Software Developer, now focused on blue-team security.
+**Aspiring SOC Analyst** · Master of IT Security student at **Ontario Tech University** · 📍 Toronto
 
-### 🔐 What I work on
-- Detection engineering & log analysis (Linux, Windows Event Logs, web servers)
-- Network threat hunting & packet analysis
-- Phishing triage and IOC extraction
-- Home SOC lab: Kali + Windows VMs on VirtualBox
+I build detection rules, hunt through logs, and write up incidents in my home SOC lab. Before security, I spent a year as a Junior Software Developer (C#/.NET, SQL Server), so I'm comfortable writing tooling, not only using it.
 
-### 🛠️ Projects
-| Project | What it does |
-|---|---|
-| [LogSentinel](https://github.com/Abhi65joshi/logsentinel) | Rule-based log detection engine, 20 detections mapped to MITRE ATT&CK |
+🎯 **Open to SOC / cybersecurity internships** · CompTIA Security+ (in progress)
 
-### 🧰 Tools & skills
-Python · Linux · Windows Event Logs · Wireshark · Nmap · Kali Linux · MITRE ATT&CK · Git
+---
 
-### 📫 Reach me
+### 🛡️ Featured projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**soc-home-lab-wazuh**](https://github.com/Abhi65joshi/soc-home-lab-wazuh) | Built a SIEM lab, ran Kali attack simulations, wrote custom Wazuh rules, mapped alerts to MITRE ATT&CK, wrote incident reports | Wazuh · Sysmon · Kali · PowerShell |
+| [**threat-hunting-visualization-lab**](https://github.com/Abhi65joshi/threat-hunting-visualization-lab) | Hypothesis-driven hunts on the Splunk BOTS v1 dataset with SPL, ATT&CK mapping and visual findings | Splunk · SPL · Python |
+| [**logsentinel**](https://github.com/Abhi65joshi/logsentinel) | Rule-based detection engine for Linux, Windows and web logs: 20 detections mapped to ATT&CK, HTML/JSON reports | Python |
+
+### 🔍 What I work on
+- **Detection engineering**: writing and tuning detection rules (Wazuh, Python)
+- **Log analysis**: Windows Event Logs, Sysmon, Linux auth logs, web server logs
+- **Threat hunting**: SPL in Splunk, packet analysis in Wireshark
+- **Incident triage**: phishing analysis, IOC extraction, incident write-ups
+
+### 🧰 Tools
+`Splunk` `Wazuh` `Sysmon` `Wireshark` `Nmap` `Kali Linux` `Python` `PowerShell` `Windows Event Logs` `Linux` `MITRE ATT&CK` `SQL` `Git`
+
+### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/abhishek-joshi-2a459721a) · abhishekjoshimit@gmail.com
-
-📍 Toronto, Ontario · Open to SOC / cybersecurity internships
