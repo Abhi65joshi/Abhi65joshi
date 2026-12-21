@@ -1,30 +1,26 @@
-# Hi, I'm Abhishek 👋
+# Hi, I'm Abhishek Joshi 👋
 
-**Aspiring SOC Analyst** · Master of IT Security student at **Ontario Tech University** · 📍 Toronto
+**Master of Information Technology Security student at Ontario Tech University** · Toronto, ON
 
-I build detection rules, hunt through logs, and write up incidents in my home SOC lab. Before security, I spent a year as a Junior Software Developer (C#/.NET, SQL Server), so I'm comfortable writing tooling, not only using it.
+**Open to Summer 2027 cybersecurity internships and co-ops.** My interests span application and network security, identity and access management, security operations, and risk and compliance. I’m also interested in cybersecurity consulting.
 
-🎯 **Open to SOC / cybersecurity internships** · CompTIA Security+ (in progress)
+As a software developer, I implemented role-based access controls in C# and ASP.NET applications and worked with users to diagnose problems and verify fixes. In my security projects, I explore how to spot suspicious activity, test defenses and explain findings to others.
 
----
+## Security projects
 
-### 🛡️ Featured projects
+| Project | What I built or investigated |
+| --- | --- |
+| [Wazuh SOC home lab](https://github.com/Abhi65joshi/soc-home-lab-wazuh) | Traced alerts to Windows and Sysmon events, wrote custom Wazuh rules for gaps in coverage and documented incidents. |
+| [LogSentinel](https://github.com/Abhi65joshi/logsentinel) | Built a Python tool that checks Windows, Linux and web logs against 20 rules mapped to MITRE ATT&CK and generates HTML and JSON reports. |
+| [Threat hunting in Splunk](https://github.com/Abhi65joshi/threat-hunting-visualization-lab) | Used SPL to investigate unusual logins and processes in the BOTS v1 dataset. Reconstructed an attack timeline and visualized findings in Splunk and Tableau. |
+| [DoS detection in software-defined networks](https://github.com/Abhi65joshi/DoS-Detection-Mitigation-SDN) | Built a four-host Mininet lab and wrote Bash scripts to test how our team’s Ryu controller distinguished short traffic spikes from sustained attacks. |
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [**soc-home-lab-wazuh**](https://github.com/Abhi65joshi/soc-home-lab-wazuh) | Built a SIEM lab, ran Kali attack simulations, wrote custom Wazuh rules, mapped alerts to MITRE ATT&CK, wrote incident reports | Wazuh · Sysmon · Kali · PowerShell |
-| [**threat-hunting-visualization-lab**](https://github.com/Abhi65joshi/threat-hunting-visualization-lab) | Hypothesis-driven hunts on the Splunk BOTS v1 dataset with SPL, ATT&CK mapping and visual findings | Splunk · SPL · Python |
-| [**logsentinel**](https://github.com/Abhi65joshi/logsentinel) | Rule-based detection engine for Linux, Windows and web logs: 20 detections mapped to ATT&CK, HTML/JSON reports | Python |
-| [**DoS-Detection-Mitigation-SDN**](https://github.com/Abhi65joshi/DoS-Detection-Mitigation-SDN) | SDN controller that watches OpenFlow flow and port stats, detects hosts flooding past a traffic threshold and blocks them automatically; includes normal vs attack traffic generators | Python · Ryu · Mininet · OpenFlow · iperf |
+## Skills and learning
 
-### 🔍 What I work on
-- **Detection engineering**: writing and tuning detection rules (Wazuh, Python)
-- **Log analysis**: Windows Event Logs, Sysmon, Linux auth logs, web server logs
-- **Threat hunting**: SPL in Splunk, packet analysis in Wireshark
-- **Incident triage**: phishing analysis, IOC extraction, incident write-ups
+- **Application and identity security** — Input validation, role-based access control, least privilege and audit trails.
+- **Network security** — TCP/IP, Wireshark, Nmap, firewall log analysis and OpenFlow.
+- **Security operations** — Splunk, Wazuh, Sysmon, MITRE ATT&CK and incident reporting.
+- **Development and automation** — Python, PowerShell, Bash, C#, ASP.NET and SQL Server.
+- **Risk and compliance** — Learning the NIST Cybersecurity Framework and PCI DSS while preparing for CompTIA Security+.
 
-### 🧰 Tools
-`Splunk` `Wazuh` `Sysmon` `Wireshark` `Nmap` `Mininet` `Ryu (SDN)` `Kali Linux` `Python` `PowerShell` `Windows Event Logs` `Linux` `MITRE ATT&CK` `SQL` `Git`
-
-### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/abhishek-joshi-2a459721a) · abhishekjoshimit@gmail.com
+[LinkedIn](https://www.linkedin.com/in/abhishek-joshi-2a459721a) · [Email](mailto:abhishekjoshimit@gmail.com)
